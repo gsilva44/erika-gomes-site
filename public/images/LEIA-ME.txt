@@ -1,8 +1,14 @@
-Imagens atuais (recortadas da arte de referência, resolução limitada):
+Imagens do site (todas reais, enviadas pela Erika, otimizadas em WebP):
 
-erika-hero.jpg    Retrato principal (topo do site)
-erika-sobre.jpg   Retrato da seção "Sobre mim"
-livro-capa.png    Capa do livro
+primeirafoto.webp          Retrato principal (topo do site)
+segundafoto.webp           Retrato da seção "Sobre mim"
+livro-capa.webp            Capa do livro (usada no destaque, na seção do livro e na compra)
+erika-evento-livro.webp    Erika com o livro em evento (carimbo de data recortado)
+erika-arte-livro.webp      Arte de divulgação "Escritora Erika Gomes" (Editora Voe)
+livro-lancamento.webp      Exemplar exposto no lançamento
+livro-exemplar-laco.webp   Exemplar da autora com laço e carta da Editora Voe
+livro-pagina-autora.webp   Recorte da página interna: só o retrato (sem biografia, telefone ou e-mail)
+livro.webp                 Capa antiga (não é mais usada; pode ser removida)
 
-Para ganhar nitidez, substitua pelos arquivos originais em alta resolução mantendo os mesmos nomes
-(ou ajuste os nomes em src/config/site.ts). Sugestão: retrato com no mínimo 1600 px de largura; capa com no mínimo 900 px de largura.
+Para trocar uma imagem, substitua o arquivo mantendo o mesmo nome, ou ajuste o caminho em src/config/site.ts.
+Não publicar a foto completa da página biográfica: ela contém telefone e e-mail pessoais.

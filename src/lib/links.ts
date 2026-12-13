@@ -6,5 +6,16 @@ export function whatsappLink(message: string = siteConfig.contact.whatsappMessag
 
 export const instagramUrl = `https://www.instagram.com/${siteConfig.contact.instagramHandle}/`;
 
-export const bookHref =
-  siteConfig.book.url || whatsappLink(siteConfig.contact.whatsappBookMessage);
+/** Link do anúncio no Mercado Livre (vazio enquanto o anúncio não estiver publicado). */
+export const mercadoLivreUrl = siteConfig.purchase.mercadoLivreUrl.trim();
+export const hasMercadoLivre = /^https:\/\/([a-z0-9-]+\.)*mercadoli(vre|bre)\.com(\.br)?\//i.test(
+  mercadoLivreUrl,
+);
+
+/** Destino do botão principal "Compre seu exemplar". */
+export const buyHref = hasMercadoLivre
+  ? mercadoLivreUrl
+  : whatsappLink(siteConfig.contact.whatsappBookMessage);
+
+/** Mantido por compatibilidade com componentes antigos. */
+export const bookHref = buyHref;

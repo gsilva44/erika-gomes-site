@@ -32,6 +32,10 @@ body {
   border-radius: 6px;
 }
 
+/* Fundos usados nas seções do livro (tons originais do site) */
+.bg-book { background-color: #fbf4ec; }
+.bg-book-deep { background-color: #6f3a26; }
+
 /* Entrada do hero: uma única sequência ao carregar a página */
 @keyframes fade-up {
   from { opacity: 0; transform: translateY(14px); }

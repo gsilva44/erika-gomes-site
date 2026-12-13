@@ -27,8 +27,8 @@ export default function OpengraphImage() {
         <div style={{ fontSize: 150, fontWeight: 700, lineHeight: 1, marginTop: 24, display: "flex" }}>
           Erika Gomes
         </div>
-        <div style={{ fontSize: 34, marginTop: 36, color: "#5B4439", maxWidth: 900, display: "flex" }}>
-          Ciência e acolhimento para transformar histórias.
+        <div style={{ fontSize: 34, marginTop: 36, color: "#5B4439", maxWidth: 960, display: "flex" }}>
+          Coautora do livro Cérebro, Comportamento &amp; Emoção — Editora Voe
         </div>
       </div>
     ),
