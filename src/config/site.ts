@@ -235,7 +235,7 @@ export const siteConfig = {
         width: 560,
         height: 560,
         alt: "Página interna do livro com o retrato de Erika Gomes na apresentação das autoras",
-        caption: "A página da Erika dentro do livro",
+        caption: "Minha página dentro do livro",
       },
     ],
   },
